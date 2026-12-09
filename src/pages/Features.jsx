@@ -100,7 +100,7 @@ const ProfileSetup = () => {
     const offset = circumference - (safeProgress / 100) * circumference;
 
     return (
-        <div className="min-h-screen w-full overflow-x-hidden bg-[#010010] text-white p-[clamp(1rem,4vw,2.5rem)] font-sans">
+        <div className="min-h-screen w-full overflow-x-hidden bg-[#010010] text-white px-[clamp(1rem,4vw,2.5rem)] pb-[clamp(1rem,4vw,2.5rem)] pt-24 sm:pt-28 xl:pt-32 font-sans">
             <div className="mx-auto w-full max-w-[1700px] px-[clamp(1rem,2vw,2rem)] flex flex-col xl:flex-row gap-[clamp(1rem,2vw,2rem)]">
 
                 {/* MAIN CONTENT (Left Side) */}
@@ -418,33 +418,111 @@ const ProfileSetup = () => {
                         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
                             {/* قائمة المنصات */}
                             {[
-                                { id: 'YouTube', color: 'text-red-500', icon: '▶️' },
-                                { id: 'Instagram', color: 'text-pink-500', icon: '📸' },
-                                { id: 'TikTok', color: 'text-white', icon: '🎵' },
-                                { id: 'Facebook', color: 'text-blue-500', icon: 'f' },
-                                { id: 'LinkedIn', color: 'text-blue-400', icon: 'in' },
-                                { id: 'WhatsApp', color: 'text-green-500', icon: '💬' }
+                                {
+                                    id: 'YouTube',
+                                    glow: 'group-hover:shadow-[0_0_24px_rgba(239,68,68,0.45)]',
+                                    activeGlow: 'shadow-[0_0_26px_rgba(239,68,68,0.45)] border-red-400/50',
+                                    iconBg: 'from-red-500/20 via-red-600/10 to-transparent border-red-500/30 text-red-400',
+                                    aura: 'bg-red-500/20',
+                                    icon: (
+                                        <svg className="w-6 h-6 drop-shadow-[0_0_10px_rgba(239,68,68,0.85)]" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                                        </svg>
+                                    )
+                                },
+                                {
+                                    id: 'Instagram',
+                                    glow: 'group-hover:shadow-[0_0_24px_rgba(236,72,153,0.45)]',
+                                    activeGlow: 'shadow-[0_0_26px_rgba(236,72,153,0.45)] border-pink-400/50',
+                                    iconBg: 'from-pink-500/20 via-fuchsia-500/15 to-amber-500/10 border-pink-500/30 text-pink-400',
+                                    aura: 'bg-pink-500/20',
+                                    icon: (
+                                        <svg className="w-6 h-6 drop-shadow-[0_0_10px_rgba(236,72,153,0.85)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                                        </svg>
+                                    )
+                                },
+                                {
+                                    id: 'TikTok',
+                                    glow: 'group-hover:shadow-[0_0_24px_rgba(34,211,238,0.4)]',
+                                    activeGlow: 'shadow-[0_0_26px_rgba(34,211,238,0.4)] border-cyan-400/50',
+                                    iconBg: 'from-cyan-400/20 via-slate-100/10 to-rose-500/20 border-cyan-400/30 text-white',
+                                    aura: 'bg-cyan-400/20',
+                                    icon: (
+                                        <svg className="w-6 h-6 drop-shadow-[0_0_10px_rgba(34,211,238,0.85)]" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                                        </svg>
+                                    )
+                                },
+                                {
+                                    id: 'Facebook',
+                                    glow: 'group-hover:shadow-[0_0_24px_rgba(59,130,246,0.45)]',
+                                    activeGlow: 'shadow-[0_0_26px_rgba(59,130,246,0.45)] border-blue-400/50',
+                                    iconBg: 'from-blue-500/25 via-blue-600/10 to-transparent border-blue-500/35 text-blue-400',
+                                    aura: 'bg-blue-500/20',
+                                    icon: (
+                                        <svg className="w-6 h-6 drop-shadow-[0_0_10px_rgba(59,130,246,0.85)]" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                        </svg>
+                                    )
+                                },
+                                {
+                                    id: 'LinkedIn',
+                                    glow: 'group-hover:shadow-[0_0_24px_rgba(14,165,233,0.45)]',
+                                    activeGlow: 'shadow-[0_0_26px_rgba(14,165,233,0.45)] border-sky-400/50',
+                                    iconBg: 'from-sky-500/25 via-blue-500/10 to-transparent border-sky-400/35 text-sky-400',
+                                    aura: 'bg-sky-500/20',
+                                    icon: (
+                                        <svg className="w-6 h-6 drop-shadow-[0_0_10px_rgba(56,189,248,0.85)]" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                        </svg>
+                                    )
+                                },
+                                {
+                                    id: 'WhatsApp',
+                                    glow: 'group-hover:shadow-[0_0_24px_rgba(34,197,94,0.45)]',
+                                    activeGlow: 'shadow-[0_0_26px_rgba(34,197,94,0.45)] border-emerald-400/50',
+                                    iconBg: 'from-emerald-500/25 via-green-500/10 to-transparent border-emerald-400/35 text-emerald-400',
+                                    aura: 'bg-emerald-500/20',
+                                    icon: (
+                                        <svg className="w-6 h-6 drop-shadow-[0_0_10px_rgba(52,211,153,0.85)]" viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.609-.391.813-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.359 2.438 1.516.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z" />
+                                        </svg>
+                                    )
+                                }
                             ].map(platform => {
                                 const isSelected = data.platforms.includes(platform.id);
                                 return (
                                     <div
                                         key={platform.id}
                                         onClick={() => togglePlatform(platform.id)}
-                                        className={`relative p-5 rounded-2xl border flex flex-col items-center justify-center gap-3 cursor-pointer transition-all duration-300 
+                                        className={`group relative overflow-hidden p-5 rounded-2xl border flex flex-col items-center justify-center gap-3.5 cursor-pointer transition-all duration-300 hover:-translate-y-1
                       ${isSelected
-                                                ? 'bg-gradient-to-b from-[#1a1029] to-[#100c19] border-purple-500 shadow-[0_0_15px_rgba(168,85,247,0.15)]'
-                                                : 'bg-[#0a0710] border-[#251b3a] hover:border-[#382a55]'}`}
+                                                ? `bg-gradient-to-b from-[#1d1132] to-[#0e081a] border-purple-400/70 shadow-[0_0_25px_rgba(168,85,247,0.28),inset_0_1px_0_rgba(255,255,255,0.08)]`
+                                                : `bg-[#0a0714]/90 border-[#251b3a] hover:border-[#4b3575] hover:bg-[#110b22] ${platform.glow}`}`}
                                     >
+                                        {/* Sweeping Shine Effect */}
+                                        <span className="pointer-events-none absolute inset-y-0 -left-24 w-16 rotate-12 bg-white/10 blur-md transition-all duration-700 group-hover:left-[125%]" />
+
+                                        {/* Subtle Top Ambient Aura */}
+                                        <div className={`pointer-events-none absolute -top-6 left-1/2 -translate-x-1/2 h-14 w-14 rounded-full blur-xl transition-opacity duration-300 ${platform.aura} ${isSelected ? 'opacity-90' : 'opacity-0 group-hover:opacity-70'}`} />
+
                                         {/* Checkbox صغير في الزاوية */}
-                                        <div className={`absolute top-2 right-2 w-4 h-4 rounded-[4px] border flex items-center justify-center transition-colors
-                      ${isSelected ? 'bg-purple-500 border-purple-500' : 'border-gray-600'}`}>
-                                            {isSelected && <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path></svg>}
+                                        <div className={`absolute top-2.5 right-2.5 w-4 h-4 rounded-[5px] border flex items-center justify-center transition-all duration-300
+                      ${isSelected ? 'bg-gradient-to-br from-purple-500 to-fuchsia-500 border-purple-400 shadow-[0_0_10px_rgba(168,85,247,0.7)]' : 'border-gray-600 group-hover:border-purple-400/60'}`}>
+                                            {isSelected && <svg className="w-2.5 h-2.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path></svg>}
                                         </div>
-                                        {/* Placeholder Icon (يمكنك استبدالها بأيقونات SVG حقيقية لاحقاً) */}
-                                        <div className={`w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold bg-[#151020] ${platform.color}`}>
+
+                                        {/* Glowing Brand Icon */}
+                                        <div className={`relative z-10 w-12 h-12 rounded-2xl border bg-gradient-to-br flex items-center justify-center transition-all duration-300 group-hover:scale-110 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] ${platform.iconBg} ${isSelected ? platform.activeGlow : ''}`}>
                                             {platform.icon}
                                         </div>
-                                        <span className={`text-sm font-medium ${isSelected ? 'text-white' : 'text-gray-400'}`}>{platform.id}</span>
+
+                                        <span className={`relative z-10 text-sm font-semibold tracking-wide transition-colors ${isSelected ? 'text-white' : 'text-gray-400 group-hover:text-gray-200'}`}>
+                                            {platform.id}
+                                        </span>
                                     </div>
                                 );
                             })}
