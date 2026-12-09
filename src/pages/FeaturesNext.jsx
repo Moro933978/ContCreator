@@ -35,7 +35,7 @@ const Features = () => {
                     navigate("/Features", { replace: true });
                 }
             } catch (error) {
-                console.error("خطأ في التحقق من البيانات:", error);
+                console.error("Error in data", error);
                 navigate("/Features", { replace: true });
             }
         };

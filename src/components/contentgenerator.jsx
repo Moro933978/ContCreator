@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Sparkles } from "lucide-react";
@@ -244,7 +243,7 @@ const ContentGenerator = () => {
   // =========================
 
   return (
-    <div className="relative min-h-screen bg-[#00020f] text-white p-4 md:p-8 mt-20 font-sans overflow-hidden">
+    <div className="relative min-h-screen bg-[#00020f] text-white px-4 pb-4 md:px-8 md:pb-8 pt-24 sm:pt-28 xl:pt-32 font-sans overflow-hidden">
 
       {/* Animated Background Blobs */}
 

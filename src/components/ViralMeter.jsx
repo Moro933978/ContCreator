@@ -399,8 +399,8 @@ export default function ViralMeterDashboard() {
   // ===================================================
 
   return (
-    <div className="min-h-screen bg-[#00020f] text-white p-3 sm:p-4 md:p-6 lg:p-8 font-sans py-10 flex justify-center selection:bg-purple-500/30 overflow-x-hidden">
-      <div className="w-full max-w-[1500px] flex flex-col py-15 gap-4 sm:gap-6">
+    <div className="min-h-screen bg-[#00020f] text-white px-3 pb-6 sm:px-4 md:px-6 lg:px-8 lg:pb-10 pt-24 sm:pt-28 xl:pt-32 font-sans flex justify-center selection:bg-purple-500/30 overflow-x-hidden">
+      <div className="w-full max-w-[1500px] flex flex-col gap-4 sm:gap-6">
         {/* TOP SECTION */}
         <div className="grid grid-cols-1 lg:grid-cols-[560px_1fr] xl:grid-cols-[600px_1fr] gap-4 sm:gap-6 items-stretch">
           {/* LEFT COLUMN */}

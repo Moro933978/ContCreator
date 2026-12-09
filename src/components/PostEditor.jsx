@@ -1096,7 +1096,7 @@ export default function App() {
         <div className="bg-glow one" />
         <div className="bg-glow two" />
 
-        <main className="editor-wrapper">
+        <main className="editor-wrapper" style={{ paddingTop: "clamp(6rem, 8vw, 8rem)" }}>
           <header className="editor-header">
             <div className="page-title-area">
               <div className="page-title-icon">

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import {
   motion,
   AnimatePresence,
@@ -179,6 +180,7 @@ function StatCard({ icon, value, label, i }) {
 /* ================= MAIN APP ================= */
 
 export default function App() {
+  const navigate = useNavigate();
   const [hookCopied, setHookCopied] = useState(false);
 
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -428,7 +430,7 @@ export default function App() {
         />
       </div>
 
-      <div className="relative z-20 mx-auto w-full max-w-[1380px] px-4 sm:px-7 lg:px-10 pt-12 sm:pt-10 pb-8 flex flex-col items-start">
+      <div className="relative z-20 mx-auto w-full max-w-[1380px] px-4 sm:px-7 lg:px-10 pt-24 sm:pt-28 xl:pt-32 pb-8 flex flex-col items-start">
         <section className="grid min-h-auto lg:min-h-[720px] items-center gap-10 lg:gap-8 grid-cols-1 lg:grid-cols-[0.95fr_1.15fr] w-full">
 
           {/* LEFT CONTENT */}
@@ -514,7 +516,7 @@ export default function App() {
               className="flex w-full flex-col sm:flex-row items-stretch sm:items-center gap-4 text-left"
             >
               <button
-                onClick={() => setIsModalOpen(true)}
+                onClick={() => navigate("/Features")}
                 onMouseEnter={() => setIsHoveredBtn(true)}
                 onMouseLeave={() => setIsHoveredBtn(false)}
                 className="group relative flex items-center justify-center gap-3 overflow-hidden rounded-2xl bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 px-6 sm:px-8 py-4 sm:py-4.5 text-sm font-extrabold text-white shadow-[0_15px_45px_rgba(79,70,229,0.4)] hover:shadow-[0_25px_65px_rgba(147,51,234,0.65)] transition-all duration-500 hover:-translate-y-1.5 active:translate-y-0"

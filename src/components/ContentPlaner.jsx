@@ -3116,7 +3116,7 @@ export default function ContentPlanner() {
     );
 
   return (
-    <main className="relative min-h-screen py-15 w-full overflow-x-hidden bg-[#02030a] text-white">
+    <main className="relative min-h-screen w-full overflow-x-hidden bg-[#02030a] text-white">
       <div className="pointer-events-none fixed inset-0 -z-0 overflow-hidden">
         <div className="absolute left-[3%] top-[-7%] h-[590px] w-[590px] rounded-full bg-violet-600/[0.15] blur-[145px]" />
         <div className="absolute left-[28%] top-[4%] h-[470px] w-[470px] rounded-full bg-fuchsia-500/[0.09] blur-[135px]" />
@@ -3128,7 +3128,7 @@ export default function ContentPlanner() {
         <div className="absolute inset-0 opacity-[0.02] [background-image:linear-gradient(rgba(255,255,255,0.055)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.055)_1px,transparent_1px)] [background-size:82px_82px]" />
       </div>
 
-      <div className="relative z-10 mx-auto w-full max-w-[1750px] px-[clamp(16px,3vw,52px)] pb-[clamp(32px,5vw,72px)] pt-[clamp(28px,4vw,56px)]">
+      <div className="relative z-10 mx-auto w-full max-w-[1750px] px-[clamp(16px,3vw,52px)] pb-[clamp(32px,5vw,72px)] pt-24 sm:pt-28 xl:pt-32">
         <section className="mb-[clamp(22px,2.5vw,34px)] flex w-full flex-col gap-6 xl:flex-row xl:items-end xl:justify-between">
           <div className="min-w-0">
             <div className="flex items-center gap-4">

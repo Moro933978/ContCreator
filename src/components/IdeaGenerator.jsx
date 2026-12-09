@@ -549,13 +549,13 @@ const IdeaGenerator = () => {
     // ========================================================
 
     return (
-        <div className="min-h-screen  bg-[#05010d] text-white p-4 md:p-6 font-sans flex flex-col xl:flex-row gap-6  overflow-x-hidden">
+        <div className="min-h-screen bg-[#05010d] text-white px-4 pb-4 md:px-6 md:pb-6 pt-24 sm:pt-28 xl:pt-32 font-sans flex flex-col xl:flex-row gap-6 overflow-x-hidden">
 
             {/* ==================================================
                 LEFT COLUMN
             ================================================== */}
 
-            <div className="flex flex-col py-20 flex-1 min-w-0 gap-6">
+            <div className="flex flex-col flex-1 min-w-0 gap-6">
 
                 {/* ==================================================
                     HEADER
