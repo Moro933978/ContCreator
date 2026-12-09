@@ -336,7 +336,7 @@ export default function Navbar() {
                 <User size={18} strokeWidth={1.8} />
               </span>
 
-              <span className="relative z-10 cursor-pointer">Log In</span>
+              {/* <span className="relative z-10 cursor-pointer">Log In</span> */}
             </button>
 
             {/* Start Creating */}

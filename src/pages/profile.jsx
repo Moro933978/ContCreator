@@ -2876,11 +2876,11 @@ export default function Profile() {
       <main className="
         relative mx-auto
         w-full max-w-none
-        px-3 py-5
-        sm:px-5 sm:py-6
+        px-3 pt-24 pb-5
+        sm:px-5 sm:pt-28 sm:pb-6
         md:px-6
         lg:px-8
-        xl:px-10 xl:py-8
+        xl:px-10 xl:pt-32 xl:pb-8
         2xl:px-12
       ">
         {/* ===================================================
